@@ -1,3 +1,4 @@
+# What's this wiki?
 DRAGON Lab.で学んだ知識をまとめておく場所
 
 # リンク集
